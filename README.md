@@ -40,6 +40,9 @@ Crea un archivo `.env` en la raíz del proyecto con las siguientes variables:
 # Ejemplo Atlas: mongodb+srv://usuario:contraseña@cluster.mongodb.net/apirest
 MONGODB_URI=mongodb://localhost:27017/apirest
 
+# Puerto del servidor (opcional, por defecto es 3000)
+PORT=3000
+
 ```
 
 ### Explicación de Variables
@@ -47,6 +50,7 @@ MONGODB_URI=mongodb://localhost:27017/apirest
 | Variable | Descripción | Ejemplo |
 |----------|-------------|---------|
 | `MONGODB_URI` | Cadena de conexión a MongoDB | `mongodb://localhost:27017/apirest` |
+| `PORT` | Puerto donde se ejecutará el servidor | `3000` |
 
 
 **Nota:** El archivo `.env` **NO se debe subir al repositorio**. Usa `.env.example` como plantilla.
